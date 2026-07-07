@@ -1,0 +1,21 @@
+{
+  "raw_rows": 11084,
+  "clean_rows": 11084,
+  "duplicates_removed": 0,
+  "date_min": "1980-12-12",
+  "date_max": "2024-11-29",
+  "all_time_return_pct": 240028.75770061492,
+  "avg_daily_return_pct": 0.10957328544805343,
+  "daily_return_std_pct": 2.780689063262494,
+  "most_volatile_year": 2000,
+  "most_volatile_year_std": 0.055137591152757424,
+  "least_volatile_year": 2017,
+  "least_volatile_year_std": 0.011090537012085155,
+  "modeling_window_start": "2014-12-02",
+  "modeling_window_end": "2024-11-29",
+  "test_set_size": 504,
+  "baseline_accuracy": 0.5456349206349206,
+  "best_model": "Decision Tree",
+  "best_model_auc": 0.4895514092894006,
+  "best_model_accuracy": 0.4623015873015873
+}

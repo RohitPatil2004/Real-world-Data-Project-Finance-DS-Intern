@@ -1,0 +1,6 @@
+Raw rows: 11084
+Duplicate dates removed: 0
+Missing values found (raw): 0
+Invalid OHLC rows removed: 0
+Final clean rows: 11084
+Date range: 1980-12-12 to 2024-11-29
